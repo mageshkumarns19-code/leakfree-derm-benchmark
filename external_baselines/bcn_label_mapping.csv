@@ -1,0 +1,13 @@
+diagnosis,diagnosis_3,mapped_to,n
+actinic keratosis,Solar or actinic keratosis,AKIEC,1088
+basal cell carcinoma,Basal cell carcinoma,BCC,3676
+dermatofibroma,Dermatofibroma,DF,168
+melanoma,"Melanoma, NOS",MEL,4003
+melanoma metastasis,Melanoma metastasis,,633
+nevus,Nevus,NV,5647
+other,<blank>,,1156
+scar,Scar,,314
+seborrheic keratosis,Seborrheic keratosis,BKL,1268
+solar lentigo,Solar lentigo,BKL,283
+squamous cell carcinoma,"Squamous cell carcinoma, NOS",,559
+vascular lesion,<blank>,VASC,151

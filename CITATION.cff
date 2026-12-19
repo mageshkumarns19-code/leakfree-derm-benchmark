@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or the lesion-level split, please cite it as below."
+title: "leakfree-derm-benchmark: lesion-level leakage-free benchmark of single-task and multi-task networks for dermoscopic skin lesion classification, segmentation and localization"
+type: software
+version: "1.0.0"
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/mageshkumarns19-code/leakfree-derm-benchmark"
+authors:
+  - family-names: "N"
+    given-names: "Mageshkumar"
+    affiliation: "SRM Institute of Science and Technology, Chennai, India"
+  - family-names: "Srinivasan"
+    given-names: "Saravanan"
+  - family-names: "N"
+    given-names: "Arunpriya"
+  - family-names: "Chelliah"
+    given-names: "Balika J"
+keywords:
+  - skin lesion analysis
+  - dermoscopy
+  - HAM10000
+  - data leakage
+  - multi-task learning
+  - benchmark
