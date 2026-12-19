@@ -1,0 +1,8 @@
+torch>=2.0
+timm>=0.9
+opencv-python
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
