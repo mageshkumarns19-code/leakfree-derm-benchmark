@@ -1,0 +1,7 @@
+*.pth
+*.pt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/images/
+data/masks/
